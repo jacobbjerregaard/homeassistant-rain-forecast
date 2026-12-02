@@ -1,6 +1,6 @@
 # Rain Forecast & History for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
+[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![Validate](https://github.com/jacobbjerregaard/homeassistant-rain-forecast/actions/workflows/validate.yml/badge.svg)](https://github.com/jacobbjerregaard/homeassistant-rain-forecast/actions/workflows/validate.yml)
 [![Tests](https://github.com/jacobbjerregaard/homeassistant-rain-forecast/actions/workflows/tests.yml/badge.svg)](https://github.com/jacobbjerregaard/homeassistant-rain-forecast/actions/workflows/tests.yml)
 
@@ -54,10 +54,10 @@ as a `daily_forecast` attribute, handy for charts and templates.
 
 ### HACS (recommended)
 
-1. In HACS, open the three-dot menu → **Custom repositories**.
-2. Add `https://github.com/jacobbjerregaard/homeassistant-rain-forecast` with
-   category **Integration**.
-3. Search for **Rain Forecast & History**, install it, and restart Home Assistant.
+[![Open your Home Assistant instance and open this repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jacobbjerregaard&repository=homeassistant-rain-forecast&category=integration)
+
+1. In HACS, search for **Rain Forecast & History** (or use the button above).
+2. Install it and restart Home Assistant.
 
 ### Manual
 
